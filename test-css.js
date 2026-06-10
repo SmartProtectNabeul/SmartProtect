@@ -1,0 +1,1 @@
+const fs = require('fs'); const css = fs.readFileSync('css/main.css', 'utf8'); let openBraces = 0; for(let i=0; i<css.length; i++) { if(css[i]==='{') openBraces++; if(css[i]==='}') openBraces--; } console.log('Open braces:', openBraces);
