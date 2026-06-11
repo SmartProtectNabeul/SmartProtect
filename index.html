@@ -11,6 +11,7 @@
   <meta property="og:type" content="website">
   <title>Smart Protect Nabeul — Sécurité Électronique & Surveillance</title>
   <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="icon" type="image/png" href="assets/camera_ip.png">
 </head>
 <body>
@@ -22,7 +23,7 @@
       <img src="assets/logo.png" alt="Smart Protect Nabeul" onerror="this.src='assets/camera_ip.png'">
       <div class="logo-text">
         <strong>Smart Protect</strong>
-        <span>Nabeul · Sécurité Électronique</span>
+        <span class="nvph">Nabeul · Sécurité Électronique</span>
       </div>
     </a>
 
@@ -77,40 +78,59 @@
   <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-overlay" aria-hidden="true"></div>
 
-  <div class="hero-content container">
-    <div style="font-size:.85rem;color:var(--gray-400);margin-bottom:20px;letter-spacing:.5px">
-      Sécurité Électronique Professionnelle · Nabeul, Tunisie
+  <div class="hero-content swiper-container-hero" style="width: 100%; height: 100%; padding: 0;">
+    <div class="swiper heroSwiper" style="width: 100%; height: 100%;">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <!-- ═══ ads here ═══ -->
+          <div class="hero-slide-placeholder" style="background-image: url('assets/stolen.png'); background-size: auto; background-position: center; display:flex; align-items:center; justify-content:center; flex-direction:column; padding: 40px; text-align:center; height: 100%;">
+            <h2 style="font-size:clamp(1.8rem, 4vw, 3rem); font-family:var(--font-head); font-weight:800; color:var(--white); margin-bottom: 16px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">PROMO VIDEOPHONE DAHUA</h2>
+            <p style="color:var(--white); font-weight:600; max-width: 600px; font-size:1.1rem; margin-bottom:24px; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">Sécurité optimale pour votre maison. Écran TFT 7 pouces, vision nocturne.</p>
+            <div><a href="produits.html" class="btn btn-primary btn-lg">Découvrir</a></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <!-- ═══ ads here ═══ -->
+          <div class="hero-slide-placeholder" style="background-image: url('assets/camera_ip.png'); background-size: contain; background-position: center; display:flex; align-items:center; justify-content:center; flex-direction:column; padding: 40px; text-align:center; height: 100%;">
+            <h2 style="font-size:clamp(1.8rem, 4vw, 3rem); font-family:var(--font-head); font-weight:800; color:var(--white); margin-bottom: 16px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">CAMÉRAS IP HAUTE DÉFINITION</h2>
+            <p style="color:var(--white); font-weight:600; max-width: 600px; font-size:1.1rem; margin-bottom:24px; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">Surveillance 24/7 avec accès distant sur votre smartphone pour une tranquillité d'esprit totale.</p>
+            <div><a href="produits.html" class="btn btn-gold btn-lg">Voir les offres</a></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <!-- ═══ ads here ═══ -->
+          <div class="hero-slide-placeholder" style="background-image: url('assets/alarm_system.png'); background-size: cover; background-position: center; display:flex; align-items:center; justify-content:center; flex-direction:column; padding: 40px; text-align:center; height: 100%;">
+            <h2 style="font-size:clamp(1.8rem, 4vw, 3rem); font-family:var(--font-head); font-weight:800; color:var(--white); margin-bottom: 16px; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">SYSTÈMES D'ALARME INTELLIGENTS</h2>
+            <p style="color:var(--white); font-weight:600; max-width: 600px; font-size:1.1rem; margin-bottom:24px; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">Protégez ce qui compte le plus avec nos systèmes d'alarme sans fil de pointe.</p>
+            <div><a href="packs.html" class="btn btn-primary btn-lg">Voir les packs</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
     </div>
-
-    <h1 class="hero-title">
-      Protégez Ce Qui <br>
-      <span class="line-accent">Compte Le Plus</span>
-    </h1>
-
-    <p class="hero-subtitle">
-      Smart Protect Nabeul — Votre expert en installation de caméras de surveillance,
-      systèmes d'alarme et solutions de sécurité électronique pour particuliers et entreprises.
-    </p>
-
-    <div class="hero-cta">
-      <a href="produits.html" class="btn btn-primary btn-lg" id="hero-btn-produits">
-        📷 Voir nos produits
-      </a>
-      <a href="packs.html" class="btn btn-gold btn-lg" id="hero-btn-devis">
-        📦 Demander un devis
-      </a>
-      <a href="index.html#localisation" class="btn btn-outline btn-lg" id="hero-btn-contact">
-        📞 Nous contacter
-      </a>
-    </div>
-
-
   </div>
-
-  <div class="hero-scroll" aria-hidden="true">SCROLL</div>
 </header>
 
-
+<!-- ═══ CATEGORY TAGS ═══ -->
+<div class="category-tags-wrapper" style="background: #50c8ff; border-bottom: 1px solid rgba(0,0,0,0.1);">
+  <div class="container" style="padding:0;">
+    <div class="category-tags" style="display:flex; overflow-x:auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 12px 24px; gap: 24px; align-items:center; scrollbar-width: none;">
+      <a href="produits.html?cat=videosurveillance" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">VIDEOSURVEILLANCE</a>
+      <a href="produits.html?cat=alarme" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">ALARME</a>
+      <a href="produits.html?cat=reseaux" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">RÉSEAUX</a>
+      <a href="produits.html?cat=informatique" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">INFORMATIQUE</a>
+      <a href="produits.html?cat=teledistribution" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">TELEDISTRIBUTION</a>
+      <a href="produits.html?cat=sonorisation" class="tag-item" style="scroll-snap-align: start; white-space:nowrap; color:#050e1f; font-weight:800; font-size:1rem; font-family:var(--font-head); text-transform:uppercase; letter-spacing:0.5px;">SONORISATION</a>
+    </div>
+  </div>
+</div>
+<style>
+.category-tags::-webkit-scrollbar { display: none; }
+.hero { min-height: 500px; height: 65vh; max-height: 700px; padding-top: var(--nav-h); }
+.swiper-container-hero { position: absolute; inset: 0; padding: 0; z-index: 2; margin-top: var(--nav-h); }
+.swiper-pagination-bullet { background: #fff; opacity: 0.5; width: 12px; height: 12px; }
+.swiper-pagination-bullet-active { opacity: 1; background: var(--gold); }
+</style>
 
 <!-- ═══ FEATURED PRODUCTS ═══ -->
 <section style="padding:80px 0" aria-labelledby="products-heading">
@@ -123,7 +143,21 @@
       Découvrez notre sélection des meilleures caméras et systèmes de sécurité
     </p>
 
-    <div class="products-grid" id="featuredProducts"></div>
+    <div style="margin-bottom: 16px; font-family: var(--font-head); font-size: 1.4rem; font-weight: 700; color: var(--gold);">Caméras Vidéosurveillance</div>
+    <div class="swiper productsSwiper" id="camerasSwiper" style="padding-bottom: 40px;">
+      <div class="swiper-wrapper" id="camerasWrapper"></div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev" style="color:var(--gold);"></div>
+      <div class="swiper-button-next" style="color:var(--gold);"></div>
+    </div>
+
+    <div style="margin-top: 48px; margin-bottom: 16px; font-family: var(--font-head); font-size: 1.4rem; font-weight: 700; color: var(--gold);">Systèmes d'Alarme</div>
+    <div class="swiper productsSwiper" id="alarmsSwiper" style="padding-bottom: 40px;">
+      <div class="swiper-wrapper" id="alarmsWrapper"></div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev" style="color:var(--gold);"></div>
+      <div class="swiper-button-next" style="color:var(--gold);"></div>
+    </div>
 
     <div style="text-align:center;margin-top:40px" class="animate-on-scroll">
       <a href="produits.html" class="btn btn-outline btn-lg">
@@ -374,6 +408,7 @@
 <button class="back-to-top" id="backToTop" aria-label="Retour en haut">▲</button>
 
 <!-- ═══ SCRIPTS ═══ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="js/data.js"></script>
 <script src="js/cart.js"></script>
 <script src="js/main.js"></script>
@@ -393,12 +428,41 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     const products = SPStore.getProducts();
-    const featured = products.filter(p => p.badge === 'popular' || p.badge === 'promo').slice(0, 8);
-    const grid = document.getElementById('featuredProducts');
-    if (grid) {
-      grid.innerHTML = (featured.length ? featured : products.slice(0, 8))
-        .map(p => renderProductCard(p, true)).join('');
+    
+    // Pour les caméras
+    const cameraCategories = ['ip', 'wifi', 'exterieur', 'interieur', 'ptz', 'nocturne'];
+    const cameras = products.filter(p => cameraCategories.includes(p.category)).slice(0, 8);
+    const camerasWrapper = document.getElementById('camerasWrapper');
+    if (camerasWrapper) {
+      camerasWrapper.innerHTML = cameras.map(p => '<div class="swiper-slide">' + renderProductCard(p, true) + '</div>').join('');
     }
+
+    // Pour les alarmes
+    const alarms = products.filter(p => p.category === 'alarme').slice(0, 8);
+    const alarmsWrapper = document.getElementById('alarmsWrapper');
+    if (alarmsWrapper) {
+      alarmsWrapper.innerHTML = alarms.map(p => '<div class="swiper-slide">' + renderProductCard(p, true) + '</div>').join('');
+    }
+
+    /* Initialize Products Swiper */
+    new Swiper('.productsSwiper', {
+      slidesPerView: 2, /* Affiche 2 éléments par vue sur mobile */
+      spaceBetween: 16,
+      grabCursor: true, /* Active le swiping avec la souris sur PC */
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        640: { slidesPerView: 2, spaceBetween: 20 },
+        768: { slidesPerView: 3, spaceBetween: 24 },
+        1024: { slidesPerView: 4, spaceBetween: 24 }
+      }
+    });
 
     /* Featured packs */
     const packs = SPStore.getPacks().slice(0, 3);
@@ -446,6 +510,20 @@
     if (typeof window.SPInitScrollAnimations === 'function') {
       window.SPInitScrollAnimations();
     }
+    
+    /* Initialize Swiper */
+    new Swiper('.heroSwiper', {
+      loop: true,
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      grabCursor: true,
+    });
   });
 </script>
 </body>

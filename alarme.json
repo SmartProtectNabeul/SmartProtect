@@ -1,0 +1,230 @@
+[
+  {
+    "id": "165",
+    "name": "Système d'Alarme Sans Fil AJAX Avec Siréne externe(HUB1)",
+    "category": "alarme",
+    "price": 1249,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_165.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Système d'Alarme Sans Fil AJAX Avec Siréne externe\n- Nombre de contact max: 100 \n- Nombre de camera max: 10 \n- type de communication: Ethernet, GSM (850/900/1800/1900 MHz) \n- Acces a distance: application android et iOS pc software \n- type de carte sim: micro \n- type d'alerte: SMS, APPEL et PUSH \n- Ajout de cameras: par flux RTSP ou en P2P pour la marque dahua \n- permet jusqu'à 100 zones sans fil \n- Alimentation: AC 110~250 V, 50/60 Hz \n- Matériel de l'enveloppe extérieure: Plastique ABS \n- batterie de secours rechargeable d’une durée maximale de 15 heures \n- Le signal sans fil est capable de couvrir des distances allant jusqu'à 2 Km dans un espace ouvert \n- Dimensions: 163 x 163 x 36 mm\nAssistance technique possible et gratuite à distance\nGarantie 3 ans",
+    "description": "Système d'Alarme Sans Fil AJAX Avec Siréne externe\n- Nombre de contact max: 100 \n- Nombre de camera max: 10 \n- type de communication: Ethernet, GSM (850/900/1800/1900 MHz) \n- Acces a distance: application android et iOS pc software \n- type de carte sim: micro \n- type d'alerte: SMS, APPEL et PUSH \n- Ajout de cameras: par flux RTSP ou en P2P pour la marque dahua \n- permet jusqu'à 100 zones sans fil \n- Alimentation: AC 110~250 V, 50/60 Hz \n- Matériel de l'enveloppe extérieure: Plastique ABS \n- batterie de secours rechargeable d’une durée maximale de 15 heures \n- Le signal sans fil est capable de couvrir des distances allant jusqu'à 2 Km dans un espace ouvert \n- Dimensions: 163 x 163 x 36 mm\nAssistance technique possible et gratuite à distance\nGarantie 3 ans",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "193",
+    "name": "Contact sans fil Ajax",
+    "category": "alarme",
+    "price": 136,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_193.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Détecteur d’ouverture sans fil qui signale les premiers signes d'intrusion dans la pièce par effraction d'une porte ou d'une fenêtre. Il peut être monté sur tous les types de portes, y compris sur une base métallique.",
+    "description": "Détecteur d’ouverture sans fil qui signale les premiers signes d'intrusion dans la pièce par effraction d'une porte ou d'une fenêtre. Il peut être monté sur tous les types de portes, y compris sur une base métallique.",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "192",
+    "name": "Détecteur de mouvement sans fil ajax",
+    "category": "alarme",
+    "price": 220,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_192.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Détecteur de mouvement sans fil qui avertit le propriétaire dès les premiers signes d'intrusion à la maison ou au bureau. Le détecteur est fixé au mur devant les portes et autres endroits susceptibles d'une intrusion par effraction.",
+    "description": "Détecteur de mouvement sans fil qui avertit le propriétaire dès les premiers signes d'intrusion à la maison ou au bureau. Le détecteur est fixé au mur devant les portes et autres endroits susceptibles d'une intrusion par effraction.",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "213",
+    "name": "Central d'alarme hybrid X64 GSM/GPRS AMC",
+    "category": "alarme",
+    "price": 982.94,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_213.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "- ZONES CÂBLÉES INTÉGRÉES:8\n- DISPOSITIFS RADIO INTÉGRÉES: 32\n- ZONES CÂBLÉES / RADIO: 64\n- SORTIES 2 intégrées pouvant passer à 14 (avec cartes sorties et claviers)\n- CODES UTILISATEUR / clés / télécommandes: 64\n- partitions: 8\n- GROUPES: 4\n- CLAVIERS: 8\n- lecteurs de badges: 8\n- mémoire événements: 1000\n- numéros de téléphone 8 pour SMS et appels privés + 8 pour CMS\n- COMMUNICATION GSM / GPRS\n- GESTION à distance GPRS Appli (iOS - Android)",
+    "description": "- ZONES CÂBLÉES INTÉGRÉES:8\n- DISPOSITIFS RADIO INTÉGRÉES: 32\n- ZONES CÂBLÉES / RADIO: 64\n- SORTIES 2 intégrées pouvant passer à 14 (avec cartes sorties et claviers)\n- CODES UTILISATEUR / clés / télécommandes: 64\n- partitions: 8\n- GROUPES: 4\n- CLAVIERS: 8\n- lecteurs de badges: 8\n- mémoire événements: 1000\n- numéros de téléphone 8 pour SMS et appels privés + 8 pour CMS\n- COMMUNICATION GSM / GPRS\n- GESTION à distance GPRS Appli (iOS - Android)",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "214",
+    "name": "Central d'alarme X412 AMC",
+    "category": "alarme",
+    "price": 451.01,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_214.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "",
+    "description": "",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "224",
+    "name": "MultiTransmitter Ajax",
+    "category": "alarme",
+    "price": 599,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_224.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Le module permettant les alarmes filaires que ce soit anciennes ou nouvelles au systèmes Ajax et gérer le système via application",
+    "description": "Le module permettant les alarmes filaires que ce soit anciennes ou nouvelles au systèmes Ajax et gérer le système via application",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "226",
+    "name": "Détecteur d'inondation Ajax",
+    "category": "alarme",
+    "price": 199,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_226.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Détecteur de fuites adressable sans fil",
+    "description": "Détecteur de fuites adressable sans fil",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "227",
+    "name": "KeyPad Ajax",
+    "category": "alarme",
+    "price": 329,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_227.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Le clavier numérique sans fil est utilisé pour armer/désarmer le système de sécurité Ajax. Il est monté dans la pièce près de la porte d'entrée pour permettre un accès rapide au clavier.",
+    "description": "Le clavier numérique sans fil est utilisé pour armer/désarmer le système de sécurité Ajax. Il est monté dans la pièce près de la porte d'entrée pour permettre un accès rapide au clavier.",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "229",
+    "name": "Central d'alarme Elkron MP500/4-N",
+    "category": "alarme",
+    "price": 653.31,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_229.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "MP500/4-N\nCentrale à 4 entrées programmables extensibles à 32. Découpage en 4 secteurs, 1 sortie relais et une sortie électrique programmable. Télégèrable à distance via des commandes DTMF, SMS et via internet avec le module IT500WEB.",
+    "description": "MP500/4-N\nCentrale à 4 entrées programmables extensibles à 32. Découpage en 4 secteurs, 1 sortie relais et une sortie électrique programmable. Télégèrable à distance via des commandes DTMF, SMS et via internet avec le module IT500WEB.",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "230",
+    "name": "Module d'extension IP1 AMC",
+    "category": "alarme",
+    "price": 689.91,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_230.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Extension IP pour connexions Internet/Cloud.\nUtilisable pour messagerie pour vigilances, Cloud service, gestion de l’appli, programmation à distance de la centrale.",
+    "description": "Extension IP pour connexions Internet/Cloud.\nUtilisable pour messagerie pour vigilances, Cloud service, gestion de l’appli, programmation à distance de la centrale.",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "231",
+    "name": "Carte d'extension IP-1W AMC",
+    "category": "alarme",
+    "price": 827.2,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_231.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Extension IP avec module Wi-Fi intégrée",
+    "description": "Extension IP avec module Wi-Fi intégrée",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  },
+  {
+    "id": "266",
+    "name": "Sirene d'Alarme  AMC iside-130",
+    "category": "alarme",
+    "price": 149.94,
+    "oldPrice": null,
+    "image": "assets/scraped/alarme_266.jpg",
+    "badge": null,
+    "availability": "En stock",
+    "shortDesc": "Sirene d'Alarme externe AMC iside-130 \n100dB à 1m\n85db à 3m\ncouleur : blanc / orange light",
+    "description": "Sirene d'Alarme externe AMC iside-130 \n100dB à 1m\n85db à 3m\ncouleur : blanc / orange light",
+    "specs": {},
+    "features": [],
+    "warranty": "1 an de garantie",
+    "installation": "Disponible",
+    "tags": [
+      "alarme"
+    ]
+  }
+]

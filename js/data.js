@@ -22,6 +22,462 @@ const SPData = {
   /* ─── Produits ─── */
   products: [
     {
+      "id": "79",
+      "name": "FICHE BNC",
+      "category": "videosurveillance",
+      "price": 1.5,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_79.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "fiche BNC",
+      "description": "fiche BNC",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "80",
+      "name": "Fiche Alimentation",
+      "category": "videosurveillance",
+      "price": 1.5,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_80.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "alimentation mâle fiche connecteur rapide pour caméra de surveillance",
+      "description": "alimentation mâle fiche connecteur rapide pour caméra de surveillance",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "81",
+      "name": "KIT VIDÉOSURVEILLANCE 2 MP – DVR 4 CANAUX + 4 CAMÉRAS 2MP",
+      "category": "videosurveillance",
+      "price": 689,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_81.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Pack Vidéosurveillance – 4 Caméras 2MP\nXVR Dahua 4 ports 5 en 1 – Modèle : 1B04-I (1080N)\n2 × Caméras dôme Dahua – Réf : HAC-T1A21P\n2 × Caméras tube Dahua – Réf : HAC-B1A21P",
+      "description": "Pack Vidéosurveillance – 4 Caméras 2MP\nXVR Dahua 4 ports 5 en 1 – Modèle : 1B04-I (1080N)\n2 × Caméras dôme Dahua – Réf : HAC-T1A21P\n2 × Caméras tube Dahua – Réf : HAC-B1A21P",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "142",
+      "name": "CAMERA DOME HD DAHUA 2MP HAC-T1A21P",
+      "category": "videosurveillance",
+      "price": 99,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_142.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "HAC-T1A21\nCaméra globe oculaire infrarouge 2MP HDCVI\nMax. 30 fps@1080p\nCVI/CVBS/AHD/TVI switchable\n3.6 mm fixed lens (2.8 mm, 6 mm optional)\nMax. IR length 20 m, Smart IR\n12 VDC",
+      "description": "HAC-T1A21\nCaméra globe oculaire infrarouge 2MP HDCVI\nMax. 30 fps@1080p\nCVI/CVBS/AHD/TVI switchable\n3.6 mm fixed lens (2.8 mm, 6 mm optional)\nMax. IR length 20 m, Smart IR\n12 VDC",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "150",
+      "name": "CAMERA IP 4MP TUBE IR30 COLORHUNTER IP67 UNV IPC2124LE-ADF28KMC",
+      "category": "videosurveillance",
+      "price": 369,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_150.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "IPC2124LE-ADF28(40)KMC-WL– Image de haute qualité avec capteur CMOS 4MP, – Ultra 265, H.265, H.264, MJPEG \n– La technologie  WDR de 120 dB permet d’obtenir une image claire dans des conditionsde forte luminosité– Prise en charge du mode couloir 9 :16– Micro et haut-parleur intégrés – IR intelligent, jusqu’à 30 m (98 pieds) de distance IR– Lumière blanche: jusqu’à 30 m (98 pi) de distance de lumière blanche– Prend en charge la carte– Micro SD: 128 G– Protection : IP67– Prise en charge de l’alimentation : PoE",
+      "description": "IPC2124LE-ADF28(40)KMC-WL– Image de haute qualité avec capteur CMOS 4MP, – Ultra 265, H.265, H.264, MJPEG \n– La technologie  WDR de 120 dB permet d’obtenir une image claire dans des conditionsde forte luminosité– Prise en charge du mode couloir 9 :16– Micro et haut-parleur intégrés – IR intelligent, jusqu’à 30 m (98 pieds) de distance IR– Lumière blanche: jusqu’à 30 m (98 pi) de distance de lumière blanche– Prend en charge la carte– Micro SD: 128 G– Protection : IP67– Prise en charge de l’alimentation : PoE",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "153",
+      "name": "CAMÉRA TUBE DAHUA 2MP 20M HAC-B1A21P",
+      "category": "videosurveillance",
+      "price": 99,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_153.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "HAC-B1A21P\nCaméra Tube HDCVI 2MP\nRésolution maximale : 30fps en 1080P\nSortie vidéo commutable : HD et SD\nObjectif fixe : 2,8 mm\nVision nocturne infrarouge (IR) jusqu’à 20 m avec Smart IR\nIndice de protection : IP67 (résistante à l’eau et à la poussière)\nAlimentation : DC 12V",
+      "description": "HAC-B1A21P\nCaméra Tube HDCVI 2MP\nRésolution maximale : 30fps en 1080P\nSortie vidéo commutable : HD et SD\nObjectif fixe : 2,8 mm\nVision nocturne infrarouge (IR) jusqu’à 20 m avec Smart IR\nIndice de protection : IP67 (résistante à l’eau et à la poussière)\nAlimentation : DC 12V",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "685",
+      "name": "CAMERA IMOU WIFI 5MP IPC-S2VBP-5M0WR",
+      "category": "videosurveillance",
+      "price": 279,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_685.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "IPC-S2VBP-5M0WR-IMOU\nModèle : IPC-S2VBP-5M0WR - Caméra Wi-Fi IMOU 5MP\nRésolution : 5 Mégapixels\nMouvement : Suivi automatique\nObjectif : 3.6 mm\nVision nocturne : IR jusqu’à 20 mètres\nÉcran : 2.4 pouces\nDétection : Personnes, sons et animaux de compagnie\nAudio : Bidirectionnel (parler & écouter)\nAlarme : Sirène intégrée\nApplication : Imou Life\nConnexion : Wi-Fi",
+      "description": "IPC-S2VBP-5M0WR-IMOU\nModèle : IPC-S2VBP-5M0WR - Caméra Wi-Fi IMOU 5MP\nRésolution : 5 Mégapixels\nMouvement : Suivi automatique\nObjectif : 3.6 mm\nVision nocturne : IR jusqu’à 20 mètres\nÉcran : 2.4 pouces\nDétection : Personnes, sons et animaux de compagnie\nAudio : Bidirectionnel (parler & écouter)\nAlarme : Sirène intégrée\nApplication : Imou Life\nConnexion : Wi-Fi",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "PROD-1781141822592-7",
+      "name": "XVR DAHUA 16 CANAUX 5M LITE DH-XVR5116HS-I3",
+      "category": "videosurveillance",
+      "price": 749,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_PROD-1781141822592-7.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "XVR 5116H-I3  \nEnregistreur vidéo numérique 16 canaux \nPrend en charge les entrées vidéo HDCVI, AHD, TVI, CVBS et IP\nEntrées de caméra IP jusqu'à 24 canaux, chaque canal jusqu'à 6MP ; bande passante entrante maximale 128 Mbps\nFlux vidéo jusqu'à 2 canaux (canal analogique) : Protection du périmètre\nFlux vidéo jusqu'à 16 canaux (canal analogique) : SMD Plus\nReconnaissance du visage humain jusqu'à 2 canaux de flux vidéo (canal analogique)\nFonctionnalités IoT et POS",
+      "description": "XVR 5116H-I3  \nEnregistreur vidéo numérique 16 canaux \nPrend en charge les entrées vidéo HDCVI, AHD, TVI, CVBS et IP\nEntrées de caméra IP jusqu'à 24 canaux, chaque canal jusqu'à 6MP ; bande passante entrante maximale 128 Mbps\nFlux vidéo jusqu'à 2 canaux (canal analogique) : Protection du périmètre\nFlux vidéo jusqu'à 16 canaux (canal analogique) : SMD Plus\nReconnaissance du visage humain jusqu'à 2 canaux de flux vidéo (canal analogique)\nFonctionnalités IoT et POS",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "641",
+      "name": "Pack 4 caméras HD 2MP DAHUA",
+      "category": "videosurveillance",
+      "price": 869,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_641.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Pack Promotionnel de la marque DAHUA \nSe compose : \n2* Caméras HD 2MP IR20M Interne\n1* Caméra HD 2mp IR20 Interne avec Micro\n1* Caméra HD 2mp Externe 80M \n1* Enregistreur Vidéo 4 Entrées 2MP lite + Disque dur SSD 512 intégré\n4* Boite de Jonction \n8* Fiche BNC \n4* Fich Alimentation \n1* Bloc d'alimentation 12V/5Ah\nNote :Le prix ne comprend que les articles mentionnés dans le pack + Installation Gratuite à Nabeul, Tunis et Sousse\nLe coût pour la liaison du câble coaxial est de 4.500dt * Métrage exigé par l'installation.",
+      "description": "Pack Promotionnel de la marque DAHUA \nSe compose : \n2* Caméras HD 2MP IR20M Interne\n1* Caméra HD 2mp IR20 Interne avec Micro\n1* Caméra HD 2mp Externe 80M \n1* Enregistreur Vidéo 4 Entrées 2MP lite + Disque dur SSD 512 intégré\n4* Boite de Jonction \n8* Fiche BNC \n4* Fich Alimentation \n1* Bloc d'alimentation 12V/5Ah\nNote :Le prix ne comprend que les articles mentionnés dans le pack + Installation Gratuite à Nabeul, Tunis et Sousse\nLe coût pour la liaison du câble coaxial est de 4.500dt * Métrage exigé par l'installation.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "PROD-1781141823900-9",
+      "name": "SPEED-DOME SARLIGHT UNV 2MP IP IR150m 20X CARTE MSD IPC-6222ER-X20P-B",
+      "category": "videosurveillance",
+      "price": 1149,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_PROD-1781141823900-9.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "IPC-6222ER-X20P-B Camera SPEED-DOME 2MP IP• Résolution jusqu'à 1 920 x 1 080, 30 ips\n\n• Zoom optique 20x (5,2 ~ 104 mm)\n\n• Ultra 265, H.265, ONVIF\n\n• IR intelligent, jusqu'à 150 m de distance IR\n\n• Conception toutes saisons\n\n• E/S d'alarme, E/S audio\n\n• 24 V CA, 24 V CC, 9 ~ 42 W\n\n• IP66, –40°C ~ +65°C\n\n• (-P)PoEAvec Support Camera PTZ UNV TR-WE45-IN",
+      "description": "IPC-6222ER-X20P-B Camera SPEED-DOME 2MP IP• Résolution jusqu'à 1 920 x 1 080, 30 ips\n\n• Zoom optique 20x (5,2 ~ 104 mm)\n\n• Ultra 265, H.265, ONVIF\n\n• IR intelligent, jusqu'à 150 m de distance IR\n\n• Conception toutes saisons\n\n• E/S d'alarme, E/S audio\n\n• 24 V CA, 24 V CC, 9 ~ 42 W\n\n• IP66, –40°C ~ +65°C\n\n• (-P)PoEAvec Support Camera PTZ UNV TR-WE45-IN",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "642",
+      "name": "Pack 4 caméras HD 2MP DAHUA",
+      "category": "videosurveillance",
+      "price": 779,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_642.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Pack Promotionnel de la marque DAHUA \nSe compose : \n4 Caméras HD 2MP IR20M ( Interne ou Externe aux choix )\n1* Enregistreur Vidéo 4 Entrées 2MP lite + Disque Dur SSD 512 intégré \n4* Boite de Jonction \n8* Fiche BNC \n4* Fich Alimentation \n1* Bloc d'alimentation 12V/5Ah\nNote :Le prix ne comprend que les articles mentionnés dans le pack + Installation Gratuite à Nabeul, Tunis et Sousse\nLe coût pour la liaison du câble coaxial est de 4.500dt * Métrage exigé par l'installation.",
+      "description": "Pack Promotionnel de la marque DAHUA \nSe compose : \n4 Caméras HD 2MP IR20M ( Interne ou Externe aux choix )\n1* Enregistreur Vidéo 4 Entrées 2MP lite + Disque Dur SSD 512 intégré \n4* Boite de Jonction \n8* Fiche BNC \n4* Fich Alimentation \n1* Bloc d'alimentation 12V/5Ah\nNote :Le prix ne comprend que les articles mentionnés dans le pack + Installation Gratuite à Nabeul, Tunis et Sousse\nLe coût pour la liaison du câble coaxial est de 4.500dt * Métrage exigé par l'installation.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "PROD-1781141824379-11",
+      "name": "CAMERA MINI SPEED DOME UNV 4XZOOM 2MP 50 IR REF IPC672LR5-AX4DUPKC",
+      "category": "videosurveillance",
+      "price": 549,
+      "oldPrice": null,
+      "image": "assets/scraped/videosurveillance_PROD-1781141824379-11.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Caméra dôme PTZ réseau de dissuasion active LightHunter 2MP Optique\n\n* Éclairage LightHunter\n\n* Fonctionnalité jour/nuit\n\n* Jusqu'à 50 m (164 pi) IR et 10 m (33 pi) de distance de lumière chaude\n\n* Jusqu'à 120 dB WDR optique (large plage dynamique)\n\n* Fenêtre en verre optique avec une transmission lumineuse plus élevée\n\n* Fenêtre antireflet IR pour augmenter la transmission infrarouge\n\n* DNR 2D/3D (réduction du bruit numérique)",
+      "description": "Caméra dôme PTZ réseau de dissuasion active LightHunter 2MP Optique\n\n* Éclairage LightHunter\n\n* Fonctionnalité jour/nuit\n\n* Jusqu'à 50 m (164 pi) IR et 10 m (33 pi) de distance de lumière chaude\n\n* Jusqu'à 120 dB WDR optique (large plage dynamique)\n\n* Fenêtre en verre optique avec une transmission lumineuse plus élevée\n\n* Fenêtre antireflet IR pour augmenter la transmission infrarouge\n\n* DNR 2D/3D (réduction du bruit numérique)",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "videosurveillance"
+      ]
+    },
+    {
+      "id": "165",
+      "name": "Système d'Alarme Sans Fil AJAX Avec Siréne externe(HUB1)",
+      "category": "alarme",
+      "price": 1249,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_165.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Système d'Alarme Sans Fil AJAX Avec Siréne externe\n- Nombre de contact max: 100 \n- Nombre de camera max: 10 \n- type de communication: Ethernet, GSM (850/900/1800/1900 MHz) \n- Acces a distance: application android et iOS pc software \n- type de carte sim: micro \n- type d'alerte: SMS, APPEL et PUSH \n- Ajout de cameras: par flux RTSP ou en P2P pour la marque dahua \n- permet jusqu'à 100 zones sans fil \n- Alimentation: AC 110~250 V, 50/60 Hz \n- Matériel de l'enveloppe extérieure: Plastique ABS \n- batterie de secours rechargeable d’une durée maximale de 15 heures \n- Le signal sans fil est capable de couvrir des distances allant jusqu'à 2 Km dans un espace ouvert \n- Dimensions: 163 x 163 x 36 mm\nAssistance technique possible et gratuite à distance\nGarantie 3 ans",
+      "description": "Système d'Alarme Sans Fil AJAX Avec Siréne externe\n- Nombre de contact max: 100 \n- Nombre de camera max: 10 \n- type de communication: Ethernet, GSM (850/900/1800/1900 MHz) \n- Acces a distance: application android et iOS pc software \n- type de carte sim: micro \n- type d'alerte: SMS, APPEL et PUSH \n- Ajout de cameras: par flux RTSP ou en P2P pour la marque dahua \n- permet jusqu'à 100 zones sans fil \n- Alimentation: AC 110~250 V, 50/60 Hz \n- Matériel de l'enveloppe extérieure: Plastique ABS \n- batterie de secours rechargeable d’une durée maximale de 15 heures \n- Le signal sans fil est capable de couvrir des distances allant jusqu'à 2 Km dans un espace ouvert \n- Dimensions: 163 x 163 x 36 mm\nAssistance technique possible et gratuite à distance\nGarantie 3 ans",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "193",
+      "name": "Contact sans fil Ajax",
+      "category": "alarme",
+      "price": 136,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_193.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Détecteur d’ouverture sans fil qui signale les premiers signes d'intrusion dans la pièce par effraction d'une porte ou d'une fenêtre. Il peut être monté sur tous les types de portes, y compris sur une base métallique.",
+      "description": "Détecteur d’ouverture sans fil qui signale les premiers signes d'intrusion dans la pièce par effraction d'une porte ou d'une fenêtre. Il peut être monté sur tous les types de portes, y compris sur une base métallique.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "192",
+      "name": "Détecteur de mouvement sans fil ajax",
+      "category": "alarme",
+      "price": 220,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_192.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Détecteur de mouvement sans fil qui avertit le propriétaire dès les premiers signes d'intrusion à la maison ou au bureau. Le détecteur est fixé au mur devant les portes et autres endroits susceptibles d'une intrusion par effraction.",
+      "description": "Détecteur de mouvement sans fil qui avertit le propriétaire dès les premiers signes d'intrusion à la maison ou au bureau. Le détecteur est fixé au mur devant les portes et autres endroits susceptibles d'une intrusion par effraction.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "213",
+      "name": "Central d'alarme hybrid X64 GSM/GPRS AMC",
+      "category": "alarme",
+      "price": 982.94,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_213.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "- ZONES CÂBLÉES INTÉGRÉES:8\n- DISPOSITIFS RADIO INTÉGRÉES: 32\n- ZONES CÂBLÉES / RADIO: 64\n- SORTIES 2 intégrées pouvant passer à 14 (avec cartes sorties et claviers)\n- CODES UTILISATEUR / clés / télécommandes: 64\n- partitions: 8\n- GROUPES: 4\n- CLAVIERS: 8\n- lecteurs de badges: 8\n- mémoire événements: 1000\n- numéros de téléphone 8 pour SMS et appels privés + 8 pour CMS\n- COMMUNICATION GSM / GPRS\n- GESTION à distance GPRS Appli (iOS - Android)",
+      "description": "- ZONES CÂBLÉES INTÉGRÉES:8\n- DISPOSITIFS RADIO INTÉGRÉES: 32\n- ZONES CÂBLÉES / RADIO: 64\n- SORTIES 2 intégrées pouvant passer à 14 (avec cartes sorties et claviers)\n- CODES UTILISATEUR / clés / télécommandes: 64\n- partitions: 8\n- GROUPES: 4\n- CLAVIERS: 8\n- lecteurs de badges: 8\n- mémoire événements: 1000\n- numéros de téléphone 8 pour SMS et appels privés + 8 pour CMS\n- COMMUNICATION GSM / GPRS\n- GESTION à distance GPRS Appli (iOS - Android)",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "214",
+      "name": "Central d'alarme X412 AMC",
+      "category": "alarme",
+      "price": 451.01,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_214.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "",
+      "description": "",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "224",
+      "name": "MultiTransmitter Ajax",
+      "category": "alarme",
+      "price": 599,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_224.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Le module permettant les alarmes filaires que ce soit anciennes ou nouvelles au systèmes Ajax et gérer le système via application",
+      "description": "Le module permettant les alarmes filaires que ce soit anciennes ou nouvelles au systèmes Ajax et gérer le système via application",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "226",
+      "name": "Détecteur d'inondation Ajax",
+      "category": "alarme",
+      "price": 199,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_226.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Détecteur de fuites adressable sans fil",
+      "description": "Détecteur de fuites adressable sans fil",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "227",
+      "name": "KeyPad Ajax",
+      "category": "alarme",
+      "price": 329,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_227.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Le clavier numérique sans fil est utilisé pour armer/désarmer le système de sécurité Ajax. Il est monté dans la pièce près de la porte d'entrée pour permettre un accès rapide au clavier.",
+      "description": "Le clavier numérique sans fil est utilisé pour armer/désarmer le système de sécurité Ajax. Il est monté dans la pièce près de la porte d'entrée pour permettre un accès rapide au clavier.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "229",
+      "name": "Central d'alarme Elkron MP500/4-N",
+      "category": "alarme",
+      "price": 653.31,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_229.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "MP500/4-N\nCentrale à 4 entrées programmables extensibles à 32. Découpage en 4 secteurs, 1 sortie relais et une sortie électrique programmable. Télégèrable à distance via des commandes DTMF, SMS et via internet avec le module IT500WEB.",
+      "description": "MP500/4-N\nCentrale à 4 entrées programmables extensibles à 32. Découpage en 4 secteurs, 1 sortie relais et une sortie électrique programmable. Télégèrable à distance via des commandes DTMF, SMS et via internet avec le module IT500WEB.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "230",
+      "name": "Module d'extension IP1 AMC",
+      "category": "alarme",
+      "price": 689.91,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_230.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Extension IP pour connexions Internet/Cloud.\nUtilisable pour messagerie pour vigilances, Cloud service, gestion de l’appli, programmation à distance de la centrale.",
+      "description": "Extension IP pour connexions Internet/Cloud.\nUtilisable pour messagerie pour vigilances, Cloud service, gestion de l’appli, programmation à distance de la centrale.",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "231",
+      "name": "Carte d'extension IP-1W AMC",
+      "category": "alarme",
+      "price": 827.2,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_231.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Extension IP avec module Wi-Fi intégrée",
+      "description": "Extension IP avec module Wi-Fi intégrée",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
+      "id": "266",
+      "name": "Sirene d'Alarme  AMC iside-130",
+      "category": "alarme",
+      "price": 149.94,
+      "oldPrice": null,
+      "image": "assets/scraped/alarme_266.jpg",
+      "badge": null,
+      "availability": "En stock",
+      "shortDesc": "Sirene d'Alarme externe AMC iside-130 \n100dB à 1m\n85db à 3m\ncouleur : blanc / orange light",
+      "description": "Sirene d'Alarme externe AMC iside-130 \n100dB à 1m\n85db à 3m\ncouleur : blanc / orange light",
+      "specs": {},
+      "features": [],
+      "warranty": "1 an de garantie",
+      "installation": "Disponible",
+      "tags": [
+        "alarme"
+      ]
+    },
+    {
       id: 'CAM-IP-001',
       name: 'Caméra IP 4MP Full HD Pro',
       category: 'ip',

@@ -1922,7 +1922,7 @@ textarea.form-input {
   :root { --nav-h: 68px; }
 
   .hamburger { display: flex; }
-
+  .nvph{ display: none; }
   .nav-menu {
     position: fixed;
     top: var(--nav-h);
